@@ -5,6 +5,7 @@
   "name": "Kill Effect",
   "description": "Lightning on player kills, visible only to you.",
   "environment": "client",
+  "mixins": ["killfx.mixins.json"],
   "entrypoints": { "client": ["com.example.killfx.KillFxClient"] },
   "depends": {
     "fabricloader": ">=0.18.0",
